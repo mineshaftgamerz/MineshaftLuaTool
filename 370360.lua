@@ -1,0 +1,10 @@
+addappid(370360)
+addappid(370361,0,"dfb63944452ed75e931854e86594f0d11d38e0bd6aa99c746bbf410b4abbe988")
+addappid(370362,0,"40737601440b1deb80773a39096956efa9bf5fe6328588b092ab451c7b8724fc")
+addappid(370363,0,"9c2cda898da6352376339be1c61351d81182ef61286f5d17ba9d0b2d3abc07e1")
+
+-- ⚠️ WARNING ⚠️
+-- This manifest belongs exclusively to CrackVerse X.
+-- Stealing, reselling, rebranding, or leaking this file is STRICTLY forbidden.
+-- If you didn’t obtain this directly from CrackVerse X, you are already in violation.
+-- Official Discord: https://discord.gg/EJ5q45zSmn

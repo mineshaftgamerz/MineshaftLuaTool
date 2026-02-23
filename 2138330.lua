@@ -1,0 +1,18 @@
+addappid(2138330)
+addappid(2138330,0,"0b2b89913e185ab0ac452b5af584c482d5a8c6f34b7b32ae2dda130deaab64bd")
+addappid(2138331,0,"2555f9afe152d9355bbc8153ed96c38750b8bbe66724062fde11810dbf132693")
+addappid(2138332,0,"4c64a4a0b1cd40244001e3d86e6fc19208ee6f1367cd117683860fcfe9e08dcb")
+addappid(2138333,0,"7991a1134455aead3222a58b1246e836804a0ef11faef0284867c29d77d23945")
+addappid(2138334,0,"7cf1934dfe03948c22b65d11c4b0df6fe4bb6f05c0b76fc6c240b730cb62c73d")
+addappid(2138335,0,"6388e0552ce0fc948e5c93e23902afa0ba9315d78f9eb491422abdc97b390409")
+addappid(2138336,0,"c318bdc3350aad3f756cadb68d2dde3954e60869c003ad15d150e0f5d95bdad9")
+addappid(2138337,0,"f9d3075d5d20d353263175bd5a682ff396fc3e2e59836a39e018ac81200c505f")
+addappid(2138338,0,"6bf9c69492004a9e232ab7c90dbdafae3ae3364cccdf4104df98f3fd02e4ddb7")
+addappid(2138339,0,"0d34fa3f0439c9b355882e4e366c4ff89f4e17d2cc2605a05f7473c48ca93bee")
+addappid(2224070,0,"13af5172058a27f8523f2caf0b4378c8dc58adf507ff3b8320ee6292ef2db899")
+
+-- ⚠️ WARNING ⚠️
+-- This manifest belongs exclusively to CrackVerse X.
+-- Stealing, reselling, rebranding, or leaking this file is STRICTLY forbidden.
+-- If you didn’t obtain this directly from CrackVerse X, you are already in violation.
+-- Official Discord: https://discord.gg/EJ5q45zSmn

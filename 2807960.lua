@@ -1,0 +1,16 @@
+addappid(2807960)
+addappid(2807963,0,"bf51eb02b6d6618e53cfed04159458edf879a832457c7c2333a4eea7a3bcd332")
+addappid(2807964,0,"3db71633bd934e3c3601f253923cde0681423ff9d47a06654df50f7046ee419d")
+addappid(2807965,0,"2df65824aab0f620dcdda53981db04e30d4ccf52e916d535c00db5933c419f59")
+addappid(2807966,0,"549e3538f02c93d5946d444eca7e980fb986bb422180cc7987780613ff568580")
+addappid(2807968,0,"9ecb637d00716f178fbc892341c18fb51d8dcf929b1f3750cf6b70349f5b2c13")
+addappid(2807969,0,"0a35c6f7a451d07c5289c5008b5a5d5707f62a33a19154fbf02c10a52e6bd53d")
+addappid(2807971,0,"4b5411bff21928a491fb766e1664ea809e79b90b30031ff444bc40aea250af8b")
+addappid(2807961,0,"73da1db186c20534ecea9f2eaca1c8372f9341dee1f6d8862b4c0787886892b3")
+addappid(3028322,0,"470339823530642f5340a16aefd1bbcd2e0a40a9c4f1c9a3d9cecbab616a08e8")
+
+-- ⚠️ WARNING ⚠️
+-- This manifest belongs exclusively to CrackVerse X.
+-- Stealing, reselling, rebranding, or leaking this file is STRICTLY forbidden.
+-- If you didn’t obtain this directly from CrackVerse X, you are already in violation.
+-- Official Discord: https://discord.gg/EJ5q45zSmn
